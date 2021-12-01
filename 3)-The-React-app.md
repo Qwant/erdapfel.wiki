@@ -28,7 +28,9 @@ The map is created and managed from src/adapters/scene.js
 
 See: https://github.com/Qwant/erdapfel/blob/master/docs/src/routing.md
 
-NB: a bit of clean-up could be done:
+## PS:
+
+a bit of clean-up could be done:
 - src/adapters vs. src/libs
 - js scripts in src/panel to move elsewhere
 - old files / folders at the root of the projects (bench, dev, docs, some local_modules, ...)
