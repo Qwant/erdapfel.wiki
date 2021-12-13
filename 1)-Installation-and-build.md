@@ -24,6 +24,7 @@ TILEVIEW_services_geocoder_useNlu=true
 TILEVIEW_userFeedback_enabled=true
 TILEVIEW_burgerMenu_products=true
 TILEVIEW_server_unsupportedBrowsers_redirect=true
+TILEVIEW_survey_surveyApiUrl=https://api.qwant.com/v2/api/ux/surveys
 ```
 
 - The business env files (dev, plive, prod) are available on [Gitlab](https://confluence.qwant.ninja/confluence/display/QMaps/Variables+d%27environnement+erdapfel), and are only useable by Qwant's employees.
