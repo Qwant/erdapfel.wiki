@@ -1,4 +1,4 @@
-## Use a feature flag
+## Feature flags
 
 Sometimes, we want to implement / merge a feature without having it visible on production yet. Here's how to do it
 
@@ -28,12 +28,12 @@ TILEVIEW_flagName_enabled=true
 
 
 
-## Change the data displayed by the suggest
+## Suggest
 
 The suggest's data is fetched and ordered in suggest.js and suggest_sources.js
 
 
-## Add new icons
+## Icons
 
 There are 3 kinds of icons in Qwant Maps:
 
