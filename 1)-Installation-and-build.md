@@ -5,7 +5,7 @@
 
 - Add a `.env` file in the root folder to set up the environment variables.
 
-- The env file below is for Github contributors, and contains values useable by any contributor (our tiles, PoI and geocoder APIs + directions API from Mapbox).
+- The env file below is for Github contributors:
 
 ```txt
 TILEVIEW_mapStyle_baseMapUrl=["https://www.qwant.com/maps/tiles/ozbasemap/{z}/{x}/{y}.pbf"]
@@ -27,7 +27,7 @@ TILEVIEW_server_unsupportedBrowsers_redirect=true
 TILEVIEW_survey_surveyApiUrl=https://api.qwant.com/v2/api/ux/surveys
 ```
 
-- The business env files (dev, plive, prod) are available on [Gitlab](https://confluence.qwant.ninja/confluence/display/QMaps/Variables+d%27environnement+erdapfel), and are only useable by Qwant's employees.
+- The business env files (dev, prod) are available on [Gitlab](https://confluence.qwant.ninja/confluence/display/QMaps/Variables+d%27environnement+erdapfel), and are only useable by Qwant's employees.
 
 
 ## Build the project
@@ -54,7 +54,7 @@ TILEVIEW_survey_surveyApiUrl=https://api.qwant.com/v2/api/ux/surveys
 With code watcher:
 
 ```
-> npm run watch  # to make a "dev" build + enable the code watcher
+> npm run watch
 ```
 
 Without code watcher:
@@ -63,7 +63,7 @@ Without code watcher:
 > webpack --config build/webpack.config.js --mode=development
 ```
 
-More generally, you can see all the available scripts in package.json
+More generally, you can see all the available build scripts in package.json
 
 
 ### How to fix end-of-line errors on the whole project?
@@ -72,4 +72,4 @@ More generally, you can see all the available scripts in package.json
 > npm run prettier:write
 ```
 
-It will also prettify/lint the source code that hasn't been pushed yet
+(It will also prettify/lint all the source code of the project)
