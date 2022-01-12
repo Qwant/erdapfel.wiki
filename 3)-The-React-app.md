@@ -1,7 +1,7 @@
 ## The entry point
 
 - src/main.js: startup
-- src/panel/app_panel.js (initialize the map, render RootComponent)
+- src/panel/app_panel.js: initialize the map, render RootComponent
 
 ## The Map
 
@@ -28,9 +28,8 @@ The map is created and managed from src/adapters/scene.js
 
 See: https://github.com/Qwant/erdapfel/blob/master/docs/src/routing.md
 
-## PS:
+## Possible future clean-up:
 
-a bit of clean-up could be done:
-- src/adapters vs. src/libs
-- js scripts in src/panel to move elsewhere
-- old files / folders at the root of the projects (bench, dev, docs, some local_modules, ...)
+- merge src/adapters and src/libs
+- move js scripts in src/panel elsewhere
+- remove old files / folders at the root of the projects (bench, dev, docs, some local_modules, ...)
