@@ -57,3 +57,12 @@ Add an icon not present in the design system:
 - Add a svg file in /public/images/remix/ ("line" svg files from https://remixicon.com/ or provided by the design team)
 - export this file as React component in src/components/ui/icons.js
 - Note: these SVG must use the props "width" and "height" (instead of "size"), and have "fill='currentColor'" set explicitly to not appear black.
+
+## Routing
+
+See router's doc here: https://github.com/Qwant/erdapfel/blob/master/docs/src/routing.md
+
+Extra tips:
+- Add a new route: see app_router.js > router.addRoute.
+- Create links between different pages of the app: use navigateTo().
+- Handle the "previous page" browser button: TODO.
