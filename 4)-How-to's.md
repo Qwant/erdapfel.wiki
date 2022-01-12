@@ -27,3 +27,7 @@ TILEVIEW_flagName_enabled=true
 - When the features becomes permanent, the flag can be cleaned up by removing the corresponding tests, the default config, and the env vars.
 
 
+
+## Change the data displayed by the suggest
+
+The suggest's data is fetched and ordered in suggest.js and suggest_sources.js
