@@ -1,4 +1,4 @@
-## Feature flags
+## Use feature flags
 
 Sometimes, we want to implement / merge a feature without having it visible on production yet. Here's how to do it
 
@@ -28,12 +28,12 @@ TILEVIEW_flagName_enabled=true
 
 
 
-## Suggest
+## Change the Suggest behavior
 
 The suggest's data is fetched and ordered in suggest.js and suggest_sources.js
 
 
-## Icons
+## Edit/add icons
 
 There are 3 kinds of icons in Qwant Maps:
 
@@ -64,5 +64,5 @@ See router's doc here: https://github.com/Qwant/erdapfel/blob/master/docs/src/ro
 
 Extra tips:
 - Add a new route: see app_router.js > router.addRoute.
-- Create links between different pages of the app: use navigateTo().
-- Handle the "previous page" browser button: TODO.
+- Create links between different pages of the app: use <a href="/page_name"> in HTML or navigateTo("page_name") in JS.
+
