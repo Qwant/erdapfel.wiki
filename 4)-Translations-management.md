@@ -24,8 +24,18 @@ Once the source strings have been pushed and merged on the main (master) branch,
 
 ### Poedit configuration
 
-TODO
+- Disable MO file generation: File > Settings > disable the MO checkbox
 
+![](https://user-images.githubusercontent.com/1225909/153230698-603c81b0-242a-424e-b77d-d9036c58036c.png)
+
+- Check the paths in Translation > Settings > Paths
+The correct paths are: /src, /views, /public/build/javascript/bundle.js and /public/build/javascript/map.js
+(they should already be correct, if not you can select the correct folders again)
+
+![](https://user-images.githubusercontent.com/1225909/153232236-4c70ab6b-60e7-4dce-a877-75ecbcc9d5df.png)
+
+- Update the PO file by clicking "Update from the code":
+![](https://user-images.githubusercontent.com/1225909/153233138-eef493c1-507a-406d-9d97-345b20d5fe91.png)
 
 ### Translating
 
