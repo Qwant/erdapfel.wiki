@@ -27,7 +27,7 @@ TILEVIEW_server_unsupportedBrowsers_redirect=true
 TILEVIEW_survey_surveyApiUrl=https://api.qwant.com/v2/api/ux/surveys
 ```
 
-- The business env files (dev, prod) are available on [Gitlab](https://confluence.qwant.ninja/confluence/display/QMaps/Variables+d%27environnement+erdapfel), and are only useable by Qwant's employees.
+- The business env files (dev, prod) are available on [Confluence](https://confluence.qwant.ninja/confluence/display/QMaps/Variables+d%27environnement+erdapfel), and are only useable by Qwant's employees.
 
 
 ## Build the project
