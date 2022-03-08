@@ -27,7 +27,6 @@ TILEVIEW_flagName_enabled=true
 - When the features becomes permanent, the flag can be cleaned up by removing the corresponding tests, the default config, and the env vars.
 
 
-
 ## Change the Suggest behavior
 
 The suggest's data is fetched and ordered in suggest.js and suggest_sources.js
@@ -47,9 +46,8 @@ To add new icons or edit the existing ones:
 
 ### Icons from the design system
 
-TODO
+These icons are currently read-only.
 
-(See https://github.com/Qwant/erdapfel/pull/1209 & https://git.qwant.ninja/product/qwant/phoenix/-/blob/master/local_modules/qwant-ponents/src/index.js)
 
 ### SVG icons displayed by the application
 
@@ -66,3 +64,27 @@ Extra tips:
 - Add a new route: see app_router.js > router.addRoute.
 - Create links between different pages of the app: use <a href="/page_name"> in HTML or navigateTo("page_name") in JS.
 
+## Use a custom tile server
+
+- Edit the .env file:
+
+```
+TILEVIEW_mapStyle_baseMapUrl='["http://your-server/path-to-basemap-tiles/{z}/{x}/{y}.pbf"]' # map tiles
+TILEVIEW_mapStyle_poiMapUrl='["http://your-server/path-to-poi-tiles/{z}/{x}/{y}.pbf"]' # poi tiles
+```
+
+The suffix `{z}/{x}/{y}.pbf` lets erdapfel specify zoom and position
+
+## Run tests
+
+- all tests: `TEST=true npm run build` then `npm run test` 
+
+- unit tests only: `npm run unit-test`
+
+- integration tests only:`npm run integration-test`
+
+## Custom map style
+
+A [style builder](https://github.com/Qwant/map-style-builder) is used behind the scene to build the style of the map and to ease the usage of the icons for the front end.
+
+The fonts used for the text displayed on the map are also built using an [OpenMapTiles script](https://github.com/Qwant/qwant-maps-fonts).
