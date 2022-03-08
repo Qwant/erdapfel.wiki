@@ -1,5 +1,9 @@
-## Clone the project
+## Requirements
 
+- Node 12
+- NPM 7
+
+## Clone the project
 
 - Clone the Erdapfel repository from Github: https://github.com/Qwant/erdapfel
 
