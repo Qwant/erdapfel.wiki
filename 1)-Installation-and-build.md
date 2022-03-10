@@ -1,7 +1,12 @@
 ## Requirements
 
-- Node 12
-- NPM 7
+- Node 16
+- NPM 8
+
+If you're using `nvm` - you can simply use the following command
+```
+> nvm use
+```
 
 ## Clone the project
 
