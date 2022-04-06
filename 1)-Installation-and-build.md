@@ -45,13 +45,13 @@ TILEVIEW_survey_surveyApiUrl=https://api.qwant.com/v2/api/ux/surveys
 - Open a terminal (on Windows 10, use WSL2):
 
 ```
+> npm install 
 > npm run build
 ```
 
 - Open a second terminal:
 
 ```
-> npm install 
 > npm run start
 ```
 
