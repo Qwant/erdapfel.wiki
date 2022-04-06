@@ -3,7 +3,8 @@
 - Node 16
 - NPM 8
 
-If you're using `nvm` - you can simply use the following command
+If you're using `nvm` - you can simply use the following command after cloning the project
+
 ```
 > nvm use
 ```
