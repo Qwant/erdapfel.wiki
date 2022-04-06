@@ -45,15 +45,16 @@ TILEVIEW_survey_surveyApiUrl=https://api.qwant.com/v2/api/ux/surveys
 - Open a terminal (on Windows 10, use WSL2):
 
 ```
-> npm install 
-> npm run start
+> npm run build
 ```
 
 - Open a second terminal:
 
 ```
-> npm run build
+> npm install 
+> npm run start
 ```
+
 - A local instance of Qwant Maps is available at this URL: http://localhost:3000/
 
 
