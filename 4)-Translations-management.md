@@ -28,6 +28,10 @@ Once the source strings have been pushed and merged on the main (master) branch,
 
 ![](https://user-images.githubusercontent.com/1225909/153230698-603c81b0-242a-424e-b77d-d9036c58036c.png)
 
+- Add the *xgettext* `--no-location` parameter in Translation > Settings > Translation Properties > Advanced Extraction Settings
+
+![Screenshot_2022-07-12_11-47-32](https://user-images.githubusercontent.com/1173464/178462628-52b2e91e-296b-4cad-b3c2-4cee7865628c.png)
+
 - Check the paths in Translation > Settings > Paths
 The correct paths are: /src, /views, /public/build/javascript/bundle.js and /public/build/javascript/map.js
 (they should already be correct, if not you can select the correct folders again)
