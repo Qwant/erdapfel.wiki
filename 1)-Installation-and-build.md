@@ -84,3 +84,8 @@ More generally, you can see all the available build scripts in package.json
 ```
 
 (It will also prettify/lint all the source code of the project)
+
+### Having trouble when building the project using Mac M1 (ARM architecture)
+
+You can still install and build the project using Intel arch with [Rosetta 2](https://support.apple.com/fr-fr/HT211861).  
+I recommend you using a copy of your Terminal app (iTerm for example) - you can find a [tutorial here](https://www.courier.com/blog/tips-and-tricks-to-setup-your-apple-m1-for-development/).
